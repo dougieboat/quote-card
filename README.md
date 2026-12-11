@@ -9,21 +9,21 @@ A rotating quote card for GitHub profile READMEs and websites. It serves an SVG 
 
 ## Use it
 
-> The public URL will be added here once the deployment is live.
+Live at **[dougieboat-quotes.vercel.app](https://dougieboat-quotes.vercel.app)**.
 
 In a GitHub README, use `<picture>` so the colours follow the reader's GitHub theme:
 
 ```html
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://QUOTE_CARD_URL/api/quote?theme=dark"/>
-  <img src="https://QUOTE_CARD_URL/api/quote?theme=light" alt="Rotating quote"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://dougieboat-quotes.vercel.app/api/quote?theme=dark"/>
+  <img src="https://dougieboat-quotes.vercel.app/api/quote?theme=light" alt="Rotating quote"/>
 </picture>
 ```
 
 On a website, `theme=auto` follows the visitor's system theme:
 
 ```html
-<img src="https://QUOTE_CARD_URL/api/quote" alt="Rotating quote"/>
+<img src="https://dougieboat-quotes.vercel.app/api/quote" alt="Rotating quote"/>
 ```
 
 ## Options
