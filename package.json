@@ -1,0 +1,15 @@
+{
+  "name": "quote-card",
+  "version": "1.0.0",
+  "description": "A rotating quote card (SVG) for GitHub profile READMEs and websites: data science, AI, grit, growth, faith, knowledge and friendship.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev-server.js",
+    "test": "node scripts/check.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

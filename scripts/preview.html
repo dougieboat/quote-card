@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>quote-card preview</title>
+<style>
+  body{margin:0;font:14px system-ui,sans-serif;display:grid;grid-template-columns:1fr 1fr}
+  section{padding:24px;display:flex;flex-direction:column;gap:18px}
+  .light{background:#ffffff;color:#1f2328}
+  .dark{background:#0d1117;color:#e6edf3}
+  h2{margin:0;font-size:15px}
+  p{margin:0;opacity:.7}
+  img{max-width:100%}
+</style>
+</head>
+<body>
+<section class="light">
+  <h2>GitHub light</h2>
+  <p>theme=light, 6 s rotation (demo)</p>
+  <img src="/api/quote?theme=light&interval=0.1">
+  <p>theme=light, bg=transparent, category=faith</p>
+  <img src="/api/quote?theme=light&bg=transparent&category=faith&interval=0.1">
+  <p>theme=light, interval=0 (single quote), width=420</p>
+  <img src="/api/quote?theme=light&interval=0&width=420">
+  <p>longest quote, id=27</p>
+  <img src="/api/quote?theme=light&id=27">
+</section>
+<section class="dark" style="color-scheme:dark">
+  <h2>GitHub dark</h2>
+  <p>theme=dark, 6 s rotation (demo)</p>
+  <img src="/api/quote?theme=dark&interval=0.1">
+  <p>theme=dark, bg=transparent, category=data</p>
+  <img src="/api/quote?theme=dark&bg=transparent&category=data&interval=0.1">
+  <p>theme=auto (follows system), interval=0, width=420</p>
+  <img src="/api/quote?interval=0&width=420">
+  <p>longest quote, id=27</p>
+  <img src="/api/quote?theme=dark&id=27">
+</section>
+</body>
+</html>
