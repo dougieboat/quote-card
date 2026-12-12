@@ -60,4 +60,4 @@ It needs Node 18 or later and has no dependencies. It deploys to Vercel as-is: `
 
 ## License
 
-Code: MIT. Quotes belong to their authors and are shown short, with credit.
+Code: MIT (see [LICENSE](LICENSE)). Quotes belong to their authors and are shown short, with credit.
